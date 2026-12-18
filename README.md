@@ -1,5 +1,5 @@
 # engineering-journey
-# Hi, I'm Rudra 👋
+# Hi, I'm Rudra
 
 I'm an aspiring Electronics & Computer Science student from Mumbai.
 
@@ -16,7 +16,7 @@ Current focus:
 - Learning C Programming
 - Learning Basic Electronics
 
-## 🚀 Goals
+ Goals
 
 - Build embedded systems projects
 - Learn C and Python
